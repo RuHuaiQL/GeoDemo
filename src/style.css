@@ -384,7 +384,7 @@ footer p { display: inline; margin-left: 8px }
     animation-delay:70ms;
   }
   .phase-preview,.phase-instruments,.timegroup,.eclipse-cross,.eclipse-note {animation-delay:120ms}
-  .lunar-calendar,.controls-grid,.solar-sites,.eclipse-timeline {animation-delay:165ms}
+  .lunar-calendar,.controls-grid,.solar-sites,.solar-timeline,.eclipse-timeline {animation-delay:165ms}
 }
 
 .observatory[data-mode=phase] {overflow-anchor:none}
